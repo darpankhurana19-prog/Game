@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
+<meta name="theme-color" content="#0f1420" />
+<meta name="description" content="Infinity Merge — endless number merging puzzle game, mobile ke liye bana." />
+<title>Infinity Merge — Endless Puzzle</title>
+<link rel="manifest" href="manifest.json" />
+<link rel="icon" href="icon.svg" type="image/svg+xml" />
+<link rel="apple-touch-icon" href="icon.svg" />
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<div class="app">
+
+  <header class="topbar">
+    <div class="brand">
+      <span class="brand-mark">∞</span>
+      <span class="brand-name">Infinity Merge</span>
+    </div>
+    <div class="scores">
+      <div class="score-box">
+        <span class="score-label">Score</span>
+        <span class="score-value" id="score">0</span>
+      </div>
+      <div class="score-box">
+        <span class="score-label">Best</span>
+        <span class="score-value" id="best">0</span>
+      </div>
+    </div>
+  </header>
+
+  <div class="toolbar">
+    <p class="hint">Swipe karo tiles move karne ke liye. Same number milao, infinite score banao!</p>
+    <div class="buttons">
+      <button id="undo-btn" class="btn btn-ghost" aria-label="Undo last move">↺ Undo</button>
+      <button id="new-btn" class="btn btn-primary" aria-label="Start new game">New Game</button>
+    </div>
+  </div>
+
+  <main class="board-wrap">
+    <div id="board" class="board">
+      <div class="grid-bg" id="grid-bg"></div>
+      <div class="tiles" id="tiles"></div>
+    </div>
+
+    <div id="overlay" class="overlay hidden">
+      <div class="overlay-card">
+        <p class="overlay-title" id="overlay-title">Game Over</p>
+        <p class="overlay-sub" id="overlay-sub">Aur koi move nahi bacha.</p>
+        <button id="overlay-btn" class="btn btn-primary">Phir Se Khelo</button>
+      </div>
+    </div>
+
+    <div id="milestone" class="milestone hidden"></div>
+  </main>
+
+  <footer class="footer">
+    <p>Board full hone tak khelte raho — number kabhi rukte nahi, infinity tak jao. 🔥</p>
+  </footer>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

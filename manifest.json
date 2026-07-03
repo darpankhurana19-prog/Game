@@ -1,0 +1,14 @@
+{
+  "name": "Infinity Merge — Endless Puzzle",
+  "short_name": "Infinity Merge",
+  "description": "Swipe karke tiles merge karo aur infinite score banao. Mobile ke liye bana ek easy, addictive puzzle game.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0b0e17",
+  "theme_color": "#0f1420",
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
